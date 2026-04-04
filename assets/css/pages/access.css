@@ -1,0 +1,76 @@
+/* ============================================
+   アクセス
+   ============================================ */
+
+/* メインセクション */
+.access-page{padding:72px 0 96px}
+.access-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+
+/* 地図 */
+.map-area{
+  border-radius:var(--radius-l);overflow:hidden;
+  height:400px;box-shadow:var(--shadow-card);
+  background:linear-gradient(135deg,rgba(91,200,200,.10),rgba(245,233,122,.08));
+  border:2px dashed var(--color-border);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:10px;color:var(--color-text-light);font-family:var(--font-display);
+}
+.map-area__icon{font-size:2.8rem}
+.map-area__label{font-size:.88rem;font-weight:700;color:var(--color-primary)}
+.map-area__note{font-size:.76rem;text-align:center;max-width:240px;line-height:1.6}
+.map-area iframe{width:100%;height:100%;border:none;display:block}
+
+/* 情報ブロック */
+.access-info{
+  background:var(--color-bg-light);border-radius:var(--radius-l);
+  padding:36px 30px;border:1.5px solid var(--color-border);
+}
+.access-info__title{
+  font-family:var(--font-display);font-size:1.1rem;font-weight:800;
+  color:var(--color-text);margin-bottom:20px;padding-bottom:16px;
+  border-bottom:2px solid var(--color-border);
+}
+.access-info__title span{color:var(--color-primary)}
+
+.access-dl{display:grid;grid-template-columns:auto 1fr;gap:0}
+.access-dl dt{
+  padding:14px 18px 14px 0;font-family:var(--font-display);font-size:.82rem;
+  font-weight:700;color:var(--color-primary);white-space:nowrap;
+  border-bottom:1px solid var(--color-border);
+  display:flex;align-items:flex-start;gap:6px;
+}
+.access-dl dd{
+  padding:14px 0;font-size:.88rem;border-bottom:1px solid var(--color-border);line-height:1.8;
+}
+.access-dl dt:last-of-type,.access-dl dd:last-of-type{border-bottom:none}
+
+/* お問い合わせ */
+.contact-section{padding:72px 0;background:var(--color-bg-light)}
+.contact-inner{max-width:600px;margin:0 auto;text-align:center}
+.contact-card{
+  background:#fff;border-radius:var(--radius-l);padding:52px 40px;
+  box-shadow:var(--shadow-card);border:1.5px solid var(--color-border);
+}
+.contact-card__icon{font-size:2.8rem;margin-bottom:14px}
+.contact-card__title{
+  font-family:var(--font-display);font-size:1.25rem;font-weight:800;
+  color:var(--color-text);margin-bottom:12px;
+}
+.contact-card__desc{
+  font-size:.9rem;color:var(--color-text-light);line-height:1.85;margin-bottom:28px;
+}
+.contact-card__email{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-display);font-size:.92rem;color:var(--color-text-light);
+  background:var(--color-bg-light);padding:12px 24px;border-radius:var(--radius-m);
+  border:1.5px dashed var(--color-border);margin-bottom:24px;
+}
+.contact-card__actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+/* レスポンシブ */
+@media(max-width:768px){
+  .access-grid{grid-template-columns:1fr;gap:28px}
+  .map-area{height:260px}
+  .access-info{padding:24px 20px}
+  .contact-card{padding:36px 24px}
+}

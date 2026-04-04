@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.pitaaan.com)",
+      "Bash(for f:*)",
+      "Bash(do)",
+      "Bash(sed -i '' -e 's|href=\"\"/assets/|href=\"\"../assets/|g' -e 's|src=\"\"/assets/|src=\"\"../assets/|g' -e 's|content=\"\"/assets/|content=\"\"../assets/|g' -e 's|href=\"\"/about/\"\"|href=\"\"../about/\"\"|g' -e 's|href=\"\"/programs/\"\"|href=\"\"../programs/\"\"|g' -e 's|href=\"\"/event-news/\"\"|href=\"\"../event-news/\"\"|g' -e 's|href=\"\"/access/\"\"|href=\"\"../access/\"\"|g' -e 's|href=\"\"/\"\"|href=\"\"../\"\"|g' \"$f\")",
+      "Bash(done)",
+      "mcp__Claude_Preview__preview_start",
+      "Read(//opt/homebrew/bin/**)",
+      "Read(//usr/local/bin/**)",
+      "Bash(/opt/homebrew/bin/brew install:*)",
+      "Bash(/opt/homebrew/bin/gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+/* ============================================
+   TOMINGについて
+   ============================================ */
+
+/* ===== ビジョン ===== */
+.vision-section{padding:80px 0}
+.vision-inner{max-width:780px;margin:0 auto}
+
+.vision-block{
+  margin-bottom:32px;padding:36px 36px 36px 44px;
+  border-radius:var(--radius-l);background:var(--color-bg-light);
+  border:1.5px solid var(--color-border);position:relative;overflow:hidden;
+}
+.vision-block::before{
+  content:'';position:absolute;top:0;left:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--color-primary),var(--color-secondary));
+}
+.vision-block:hover{box-shadow:var(--shadow-card);border-color:var(--color-primary)}
+.vision-block__icon{font-size:2rem;margin-bottom:10px}
+.vision-block__title{
+  font-family:var(--font-display);font-size:1.15rem;font-weight:800;
+  color:var(--color-primary);margin-bottom:14px;
+}
+.vision-block__text{font-size:.93rem;color:var(--color-text);line-height:2.05}
+
+/* ===== ネーミング ===== */
+.naming-section{padding:80px 0;background:var(--color-bg-light)}
+.naming-inner{max-width:680px;margin:0 auto}
+
+.naming-card{
+  background:#fff;border-radius:var(--radius-l);padding:52px 44px;
+  text-align:center;box-shadow:var(--shadow-card);position:relative;overflow:hidden;
+}
+.naming-card::after{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(91,200,200,.03),rgba(245,233,122,.03));
+  pointer-events:none;
+}
+.naming-display{
+  font-family:var(--font-display);font-size:clamp(2.8rem,7vw,4.2rem);
+  font-weight:900;line-height:1;margin-bottom:10px;
+}
+.naming-display .t-tomi{color:var(--color-primary)}
+.naming-display .t-ing{color:var(--color-secondary)}
+.naming-ruby{
+  font-family:var(--font-display);font-size:1rem;
+  color:var(--color-text-light);margin-bottom:28px;letter-spacing:.35em;
+}
+
+.naming-formula{
+  display:flex;justify-content:center;align-items:center;gap:0;margin-bottom:30px;
+}
+.naming-part{
+  padding:10px 22px;font-family:var(--font-display);font-weight:700;font-size:.88rem;
+}
+.naming-part--tomi{
+  background:var(--color-primary-light);color:var(--color-primary-dark);
+  border-radius:var(--radius-s) 0 0 var(--radius-s);
+}
+.naming-part--plus{
+  display:flex;align-items:center;padding:0 10px;
+  font-weight:800;color:var(--color-text-light);
+}
+.naming-part--ing{
+  background:rgba(245,233,122,.35);color:#7a6b00;
+  border-radius:0 var(--radius-s) var(--radius-s) 0;
+}
+
+.naming-desc{
+  font-size:.93rem;color:var(--color-text-light);line-height:1.95;
+  text-align:left;border-top:1px solid var(--color-border);padding-top:26px;
+}
+.naming-desc em{font-style:normal;font-weight:700;color:var(--color-primary)}
+
+/* ===== 利用案内(about内) ===== */
+.howto-about{padding:80px 0}
+.howto-about .howto-wrap{max-width:780px;margin:0 auto}
+
+/* ===== レスポンシブ ===== */
+@media(max-width:768px){
+  .vision-block{padding:24px 20px 24px 30px}
+  .naming-card{padding:36px 24px}
+}

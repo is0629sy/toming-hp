@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>イベント＆ニュース | TOMING（とみんぐ）</title>
+  <meta name="description" content="TOMINGのイベント情報・最新ニュースをお届けします。">
+  <meta property="og:title" content="イベント＆ニュース | TOMING（とみんぐ）">
+  <meta property="og:description" content="TOMINGのイベント情報・最新ニュースをお届けします。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="../assets/images/ogp.png">
+  <meta property="og:url" content="https://toming.jp/event-news/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/global.css">
+  <link rel="stylesheet" href="../assets/css/pages/event-news.css">
+</head>
+<body>
+
+  <!-- ヘッダー -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="../" class="site-logo" aria-label="TOMINGトップページへ">
+        <div class="site-logo__img" aria-hidden="true">T</div>
+        <span class="site-logo__text">TOMING</span>
+      </a>
+      <nav role="navigation" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="../">TOP</a></li>
+          <li><a href="../about/">TOMINGについて</a></li>
+          <li><a href="../programs/">プログラム</a></li>
+          <li><a href="../event-news/">イベント＆ニュース</a></li>
+          <li><a href="../access/">アクセス</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav" role="navigation" aria-label="モバイルナビゲーション">
+    <ul>
+      <li><a href="../">TOP</a></li>
+      <li><a href="../about/">TOMINGについて</a></li>
+      <li><a href="../programs/">プログラム</a></li>
+      <li><a href="../event-news/">イベント＆ニュース</a></li>
+      <li><a href="../access/">アクセス</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ページヒーロー -->
+    <div class="page-hero">
+      <div class="cloud cloud--1" aria-hidden="true"><span></span></div>
+      <div class="cloud cloud--3" aria-hidden="true"><span></span></div>
+      <div class="container">
+        <p class="section-label">EVENT &amp; NEWS</p>
+        <h1 class="page-hero__title">イベント＆ニュース</h1>
+        <p class="page-hero__desc">TOMINGの最新情報をお届けします</p>
+      </div>
+    </div>
+
+    <!-- フィルタータブ -->
+    <section class="filter-bar" aria-label="記事フィルター">
+      <div class="container">
+        <div class="filter-tabs" role="tablist">
+          <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">すべて</button>
+          <button class="filter-tab" data-filter="news" role="tab" aria-selected="false">#news</button>
+          <button class="filter-tab" data-filter="event" role="tab" aria-selected="false">#event</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ニュース一覧 -->
+    <section class="news-list" aria-label="記事一覧">
+      <div class="container">
+        <div class="news-list-grid">
+
+          <!-- 1 -->
+          <article class="news-card fade-in" data-tag="event">
+            <div class="news-card__thumb news-card__thumb--event" aria-hidden="true">🌸</div>
+            <div class="news-card__body">
+              <div class="news-card__meta">
+                <span class="tag tag--event">#event</span>
+                <time class="news-card__date" datetime="2025-04-20">2025.04.20</time>
+              </div>
+              <h3 class="news-card__title">春の特別イベント「桜と一緒に何か作ろう！」開催のお知らせ</h3>
+              <p class="news-card__excerpt">富岡町の桜が見頃を迎える4月、TOMINGで春の特別体験イベントを開催します。デジタルイラストや写真加工など桜をテーマに。</p>
+              <a href="#" class="news-card__link">続きを読む →</a>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="news-card fade-in fade-in-d1" data-tag="news">
+            <div class="news-card__thumb news-card__thumb--news" aria-hidden="true">📢</div>
+            <div class="news-card__body">
+              <div class="news-card__meta">
+                <span class="tag tag--news">#news</span>
+                <time class="news-card__date" datetime="2025-04-05">2025.04.05</time>
+              </div>
+              <h3 class="news-card__title">TOMING、2025年4月より正式オープン！</h3>
+              <p class="news-card__excerpt">皆さまのご支援のもと、TOMINGがいよいよ正式にオープンします。放課後の居場所として週3日開所予定。</p>
+              <a href="#" class="news-card__link">続きを読む →</a>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="news-card fade-in fade-in-d2" data-tag="event">
+            <div class="news-card__thumb news-card__thumb--event" aria-hidden="true">🖨️</div>
+            <div class="news-card__body">
+              <div class="news-card__meta">
+                <span class="tag tag--event">#event</span>
+                <time class="news-card__date" datetime="2025-03-15">2025.03.15</time>
+              </div>
+              <h3 class="news-card__title">3Dプリンター体験会レポート</h3>
+              <p class="news-card__excerpt">先日開催した3Dプリンター体験会には10名の小中学生が参加。初めて触れる3Dプリンターに目を輝かせていました。</p>
+              <a href="#" class="news-card__link">続きを読む →</a>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="news-card fade-in" data-tag="news">
+            <div class="news-card__thumb news-card__thumb--news" aria-hidden="true">🤝</div>
+            <div class="news-card__body">
+              <div class="news-card__meta">
+                <span class="tag tag--news">#news</span>
+                <time class="news-card__date" datetime="2025-02-28">2025.02.28</time>
+              </div>
+              <h3 class="news-card__title">パートナー企業との連携協定を締結しました</h3>
+              <p class="news-card__excerpt">TOMINGの活動を応援してくださる企業・団体との連携協定を締結。より充実したプログラム提供を目指します。</p>
+              <a href="#" class="news-card__link">続きを読む →</a>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="news-card fade-in fade-in-d1" data-tag="event">
+            <div class="news-card__thumb news-card__thumb--event" aria-hidden="true">🎨</div>
+            <div class="news-card__body">
+              <div class="news-card__meta">
+                <span class="tag tag--event">#event</span>
+                <time class="news-card__date" datetime="2025-02-10">2025.02.10</time>
+              </div>
+              <h3 class="news-card__title">冬のデジタルアートワークショップ開催報告</h3>
+              <p class="news-card__excerpt">寒い冬の放課後、子どもたちがTOMINGに集まりデジタルアート体験。個性あふれる作品が完成しました。</p>
+              <a href="#" class="news-card__link">続きを読む →</a>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="news-card fade-in fade-in-d2" data-tag="news">
+            <div class="news-card__thumb news-card__thumb--news" aria-hidden="true">🏫</div>
+            <div class="news-card__body">
+              <div class="news-card__meta">
+                <span class="tag tag--news">#news</span>
+                <time class="news-card__date" datetime="2025-01-20">2025.01.20</time>
+              </div>
+              <h3 class="news-card__title">富岡町立小中学校との連携がスタート</h3>
+              <p class="news-card__excerpt">地域の学校との連携プログラムが始まりました。放課後の居場所として、デジタル教育の場としてTOMINGを活用。</p>
+              <a href="#" class="news-card__link">続きを読む →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="site-logo__text">TOMING</span>
+          <p>富岡町の子どもたちが、<br>自分のやりたいを見つける拠点。<br>富岡ワーキングベース内<br>{{運営会社名}}</p>
+        </div>
+        <nav aria-label="フッターナビゲーション">
+          <p class="footer-heading">Menu</p>
+          <ul class="footer-links">
+            <li><a href="../">TOP</a></li>
+            <li><a href="../about/">TOMINGについて</a></li>
+            <li><a href="../programs/">プログラム</a></li>
+            <li><a href="../event-news/">イベント＆ニュース</a></li>
+            <li><a href="../access/">アクセス</a></li>
+          </ul>
+        </nav>
+        <div>
+          <p class="footer-heading">SNS</p>
+          <div class="sns-links">
+            <a href="#" class="sns-link" aria-label="Instagram（準備中）" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 TOMING. All rights reserved. / {{運営会社名}}</p></div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

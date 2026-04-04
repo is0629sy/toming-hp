@@ -1,0 +1,58 @@
+/* ============================================
+   イベント＆ニュース
+   ============================================ */
+
+/* フィルタータブ */
+.filter-bar{padding:32px 0 0}
+.filter-tabs{display:flex;gap:10px;flex-wrap:wrap}
+.filter-tab{
+  font-family:var(--font-display);font-size:.88rem;font-weight:700;
+  padding:10px 26px;border-radius:var(--radius-pill);
+  border:2px solid var(--color-border);background:#fff;
+  color:var(--color-text-light);transition:all var(--ease);
+}
+.filter-tab:hover{border-color:var(--color-primary);color:var(--color-primary)}
+.filter-tab.active{
+  background:var(--color-primary);border-color:var(--color-primary);
+  color:#fff;box-shadow:var(--shadow-btn);
+}
+
+/* ニュース一覧 */
+.news-list{padding:40px 0 96px}
+.news-list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+
+/* 各カードのスタイルは global + top.css の .news-card を再利用 */
+.news-card{
+  background:#fff;border-radius:var(--radius-m);overflow:hidden;
+  border:1.5px solid var(--color-border);transition:all var(--ease);
+}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-card-hover);border-color:var(--color-primary)}
+.news-card__thumb{
+  height:170px;display:flex;align-items:center;justify-content:center;font-size:3rem;
+}
+.news-card__thumb--news{background:linear-gradient(135deg,rgba(91,200,200,.12),rgba(91,200,200,.04))}
+.news-card__thumb--event{background:linear-gradient(135deg,rgba(255,143,171,.12),rgba(255,143,171,.04))}
+.news-card__body{padding:22px}
+.news-card__meta{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.news-card__date{font-size:.76rem;color:var(--color-text-light);font-family:var(--font-display)}
+.news-card__title{
+  font-family:var(--font-display);font-size:.97rem;font-weight:700;
+  color:var(--color-text);line-height:1.55;margin-bottom:10px;
+}
+.news-card__excerpt{
+  font-size:.82rem;color:var(--color-text-light);line-height:1.75;margin-bottom:16px;
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;
+}
+.news-card__link{
+  font-family:var(--font-display);font-size:.84rem;font-weight:700;
+  color:var(--color-primary);display:inline-flex;align-items:center;gap:6px;
+  transition:gap var(--ease);
+}
+.news-card__link:hover{gap:12px}
+
+/* レスポンシブ */
+@media(max-width:1024px){.news-list-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){
+  .news-list-grid{grid-template-columns:1fr}
+  .filter-tab{font-size:.8rem;padding:8px 18px}
+}
